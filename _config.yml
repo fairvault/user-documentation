@@ -1,6 +1,8 @@
-title: FAIRVault
-description: This site will contain FAIRVault documentation.
+title: FAIRVault User Guide
+description: This site contains documentation for users of FAIRVault.
 url: "https://fairvault.github.io"
+
+favicon_ico: "docs/guides/images/Fairvault_logo_Small_RGB.png"
 
 remote_theme: just-the-docs/just-the-docs
 color_scheme: fairvault
